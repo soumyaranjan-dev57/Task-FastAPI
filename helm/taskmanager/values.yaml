@@ -3,14 +3,14 @@ namespace: taskmanager
 backend:
   image:
     repository: 439996179042.dkr.ecr.ap-south-1.amazonaws.com/taskmanager-dev-backend
-    tag: "v1"
+    tag: "af1d745cd1e0424210625625735d5a41409fa670"
   replicas: 1
   port: 8000
 
 frontend:
   image:
     repository: 439996179042.dkr.ecr.ap-south-1.amazonaws.com/taskmanager-dev-frontend
-    tag: "v2"
+    tag: "af1d745cd1e0424210625625735d5a41409fa670"
   replicas: 1
   port: 80
 
