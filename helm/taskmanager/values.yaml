@@ -1,0 +1,21 @@
+namespace: taskmanager
+
+backend:
+  image:
+    repository: 439996179042.dkr.ecr.ap-south-1.amazonaws.com/taskmanager-dev-backend
+    tag: "v1"
+  replicas: 1
+  port: 8000
+
+frontend:
+  image:
+    repository: 439996179042.dkr.ecr.ap-south-1.amazonaws.com/taskmanager-dev-frontend
+    tag: "v1"
+  replicas: 1
+  port: 80
+
+postgres:
+  image: postgres:18-alpine
+  database: taskmanager
+  username: taskmanager_user
+  storage: 5Gi

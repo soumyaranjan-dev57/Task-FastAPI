@@ -13,3 +13,12 @@ venv/
 # Node
 node_modules/
 dist/
+
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+crash.log
+crash.*.log
