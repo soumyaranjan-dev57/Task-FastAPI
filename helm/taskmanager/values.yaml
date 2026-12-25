@@ -10,7 +10,7 @@ backend:
 frontend:
   image:
     repository: 439996179042.dkr.ecr.ap-south-1.amazonaws.com/taskmanager-dev-frontend
-    tag: "v1"
+    tag: "v2"
   replicas: 1
   port: 80
 

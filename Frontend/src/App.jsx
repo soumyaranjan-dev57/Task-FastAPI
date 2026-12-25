@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 
-const API_URL = "http://localhost:8000/api";
+const API_URL = "/api";
 
 function App() {
   const [activeTab, setActiveTab] = useState("tasks");
