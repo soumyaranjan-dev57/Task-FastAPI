@@ -1,0 +1,20 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: taskmanager
+  namespace: argocd
+spec:
+  project: default
+  source:
+    repoURL: https://github.com/soumyaranjan-dev57/Task-FastAPI.git
+    targetRevision: main
+    path: helm/taskmanager
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: taskmanager
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
+    syncOptions:
+      - CreateNamespace=true
